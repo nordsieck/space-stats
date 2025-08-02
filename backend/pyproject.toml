@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "space-stats-backend"
+version = "0.1.0"
+description = "Get data and performan analysis"
+authors = ["Theodore Nordsieck"]
+license = "UNLICENSED"
+packages = []
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.13.1"
+beautifulsoup4 = "^4.12.3"
+requests = "^2.32.3"
+wikipedia = "^1.4.0"
+pandas = "^2.2.3"
+lxml = "^5.3.0"
+html5lib = "^1.1"
+
+[tool.poetry.dev-dependencies]
+ruff = "^0.8.4"
